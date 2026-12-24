@@ -1,0 +1,194 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hant">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>從農場到餐桌: game_lib.h 原始程式檔</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">從農場到餐桌
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 產生者: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','搜尋');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">載入中...</div>
+<div class="SRStatus" id="Searching">搜尋中...</div>
+<div class="SRStatus" id="NoMatches">無符合項目</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">game_lib.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="game__lib_8h.html">查看本檔案說明文件.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef GAME_LIB_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define GAME_LIB_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="data__format_8h.html">data_format.h</a>&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="foldopen" id="foldopen00005" data-start="" data-end="">
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a8e43f4a3b88c32f926af9673c3764e4d">    5</a></span><span class="preprocessor">#define MAX_WORLD_OBJECTS \</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">    (2 * MAX_PLANTS + 2 * MAX_ANIMALS + MAX_TABLES \</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">    + 2 * MAX_KITCHEN + 3)</span></div>
+</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">    9</a></span><span class="keyword">typedef</span> <span class="keyword">enum</span> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a9860215c7126bbb55f06f56b16317928">   10</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a9860215c7126bbb55f06f56b16317928">WorldMelon</a>,</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84aa33d8a582651d06e0b94452146cd0953">   11</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84aa33d8a582651d06e0b94452146cd0953">WorldApple</a>,</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a2e43872a985a82072a539c6a531b20bd">   12</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a2e43872a985a82072a539c6a531b20bd">WorldPig</a>,</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1ae1109e2d34edac7f5e37df951107d5">   13</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1ae1109e2d34edac7f5e37df951107d5">WorldCow</a>,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a73e2aca614dfd781a5a278c23bf71da7">   14</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a73e2aca614dfd781a5a278c23bf71da7">WorldPan</a>,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1997faa764eee27740c66c5c697c978f">   15</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1997faa764eee27740c66c5c697c978f">WorldBlender</a>,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84af9a79984e32ea64633dc4b6c352b0446">   16</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84af9a79984e32ea64633dc4b6c352b0446">WorldTable</a>,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a3a0f58a982231afc8df8d60b9d5912fd">   17</a></span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a3a0f58a982231afc8df8d60b9d5912fd">WorldStorage</a>,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <a class="code hl_enumvalue" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84ae689d27cef11866d93a759f50bb5262d">WorldTrash</a></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84ae689d27cef11866d93a759f50bb5262d">   19</a></span>} <a class="code hl_enumeration" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">WorldKind</a>;</div>
+</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="structWorldObject.html">   21</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="structWorldObject.html#a8e0a5188b82859b4706c4d9c1e32931b">   22</a></span>    <a class="code hl_enumeration" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">WorldKind</a> <a class="code hl_variable" href="structWorldObject.html#a8e0a5188b82859b4706c4d9c1e32931b">kind</a>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="structWorldObject.html#a1e0d0d0c6ff339b34fb55c5f08db42c0">   23</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structWorldObject.html#a1e0d0d0c6ff339b34fb55c5f08db42c0">index</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="structWorldObject.html#a7e3e0a560c1553971350344495cd2515">   24</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structWorldObject.html#a7e3e0a560c1553971350344495cd2515">x</a>, y;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="structWorldObject.html#a49539862b65ff3bce98af6c1c5e409c8">   25</a></span>    <span class="keywordtype">int</span> w, <a class="code hl_variable" href="structWorldObject.html#a49539862b65ff3bce98af6c1c5e409c8">h</a>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>} <a class="code hl_struct" href="structWorldObject.html">WorldObject</a>;</div>
+</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">extern</span> <span class="stringliteral">&quot;C&quot;</span> {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a6afec1cd3950e9a1ce2966c1358b2020">game_world_objects</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structGame.html">Game</a>* g, <a class="code hl_struct" href="structWorldObject.html">WorldObject</a>* out);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#aa6a1c0ea604aecec52f11deccb02669d">game_world_move</a>(<a class="code hl_struct" href="structGame.html">Game</a>* g, <span class="keywordtype">int</span> dx, <span class="keywordtype">int</span> dy, <span class="keywordtype">float</span> dt);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#aefc2500be4ae97d6eebd3e74108ae045">game_world_nearest</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structGame.html">Game</a>* g,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keyword">const</span> <a class="code hl_struct" href="structWorldObject.html">WorldObject</a>* objects,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">int</span> count);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#ac7a2204e2c5582cea2dae9a9f15a1de7">game_world_interact</a>(<a class="code hl_struct" href="structGame.html">Game</a>* g);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#a152d338348d920b98a35aa1d7805c289">game_init</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> goal, <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> seed);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#ae6cda28835b02276af32226181c6d0b8">game_reset</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> goal);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#a80bcaafb71c6e1edc426d509242b1c01">game_tick</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#ae084995a2152537761134eebb3ecb485">game_harvest</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> melon, <span class="keywordtype">int</span> index);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a5833969e9520f0cee10ff23cf88c2c61">game_butcher</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> pig, <span class="keywordtype">int</span> index);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#addef58488fa918f3790135c57eb6dce4">game_start_pan</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <a class="code hl_enumeration" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a> item);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#ad692a6e376bebccca5f698eef453937f">game_start_blender</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <a class="code hl_enumeration" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a> item);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a241c0018ecced1f2138f2ede0d73be3e">game_collect_pan</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a638e19e68a93b3cdb5108188c1d92666">game_collect_blender</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#abeefd19727f88e5309809b223f3f5e62">game_add_bonus</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#af14dc092f82dc8fed2e39db198d6bcb3">game_serve</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> table);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a7663c3028037df7aac275ce4343cd8a2">game_repair</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <span class="keywordtype">int</span> table);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a82990e044e22ead591e054798bb6f22d">game_upgrade</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g, <a class="code hl_enumeration" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a> type);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keywordtype">void</span> <a class="code hl_function" href="game__lib_8h.html#a352f3ed1b3c0a3b067cac942050c1c19">game_next_day</a>(<a class="code hl_struct" href="structGame.html">Game</a> *g);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keywordtype">int</span> <a class="code hl_function" href="game__lib_8h.html#a5034808967ef53ebc3fb50b0f74f9405">game_cost</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structGame.html">Game</a> *g, <a class="code hl_enumeration" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a> type);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_function" href="game__lib_8h.html#abd40cff60e9d9714a03d7ba29d37e636">game_item_name</a>(<span class="keywordtype">int</span> item);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="adata__format_8h_html"><div class="ttname"><a href="data__format_8h.html">data_format.h</a></div></div>
+<div class="ttc" id="adata__format_8h_html_a9933216bbddb97e671cd515e268dfa42"><div class="ttname"><a href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a></div><div class="ttdeci">Item</div><div class="ttdef"><b>Definition</b> <a href="data__format_8h_source.html#l00011">data_format.h:11</a></div></div>
+<div class="ttc" id="adata__format_8h_html_afcec0693095c8153b894d2a4f32963f2"><div class="ttname"><a href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a></div><div class="ttdeci">Upgrade</div><div class="ttdef"><b>Definition</b> <a href="data__format_8h_source.html#l00012">data_format.h:12</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a152d338348d920b98a35aa1d7805c289"><div class="ttname"><a href="game__lib_8h.html#a152d338348d920b98a35aa1d7805c289">game_init</a></div><div class="ttdeci">void game_init(Game *g, int goal, unsigned int seed)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00030">game_lib.c:30</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a241c0018ecced1f2138f2ede0d73be3e"><div class="ttname"><a href="game__lib_8h.html#a241c0018ecced1f2138f2ede0d73be3e">game_collect_pan</a></div><div class="ttdeci">int game_collect_pan(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00260">game_lib.c:260</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a352f3ed1b3c0a3b067cac942050c1c19"><div class="ttname"><a href="game__lib_8h.html#a352f3ed1b3c0a3b067cac942050c1c19">game_next_day</a></div><div class="ttdeci">void game_next_day(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00461">game_lib.c:461</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a5034808967ef53ebc3fb50b0f74f9405"><div class="ttname"><a href="game__lib_8h.html#a5034808967ef53ebc3fb50b0f74f9405">game_cost</a></div><div class="ttdeci">int game_cost(const Game *g, Upgrade type)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00389">game_lib.c:389</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a5833969e9520f0cee10ff23cf88c2c61"><div class="ttname"><a href="game__lib_8h.html#a5833969e9520f0cee10ff23cf88c2c61">game_butcher</a></div><div class="ttdeci">int game_butcher(Game *g, int pig, int index)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00280">game_lib.c:280</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a638e19e68a93b3cdb5108188c1d92666"><div class="ttname"><a href="game__lib_8h.html#a638e19e68a93b3cdb5108188c1d92666">game_collect_blender</a></div><div class="ttdeci">int game_collect_blender(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00265">game_lib.c:265</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a6afec1cd3950e9a1ce2966c1358b2020"><div class="ttname"><a href="game__lib_8h.html#a6afec1cd3950e9a1ce2966c1358b2020">game_world_objects</a></div><div class="ttdeci">int game_world_objects(const Game *g, WorldObject *out)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00494">game_lib.c:494</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a7663c3028037df7aac275ce4343cd8a2"><div class="ttname"><a href="game__lib_8h.html#a7663c3028037df7aac275ce4343cd8a2">game_repair</a></div><div class="ttdeci">int game_repair(Game *g, int table)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00381">game_lib.c:381</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a80bcaafb71c6e1edc426d509242b1c01"><div class="ttname"><a href="game__lib_8h.html#a80bcaafb71c6e1edc426d509242b1c01">game_tick</a></div><div class="ttdeci">void game_tick(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00122">game_lib.c:122</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a82990e044e22ead591e054798bb6f22d"><div class="ttname"><a href="game__lib_8h.html#a82990e044e22ead591e054798bb6f22d">game_upgrade</a></div><div class="ttdeci">int game_upgrade(Game *g, Upgrade type)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00409">game_lib.c:409</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">WorldKind</a></div><div class="ttdeci">WorldKind</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00009">game_lib.h:9</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a1997faa764eee27740c66c5c697c978f"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1997faa764eee27740c66c5c697c978f">WorldBlender</a></div><div class="ttdeci">@ WorldBlender</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00015">game_lib.h:15</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a1ae1109e2d34edac7f5e37df951107d5"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a1ae1109e2d34edac7f5e37df951107d5">WorldCow</a></div><div class="ttdeci">@ WorldCow</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00013">game_lib.h:13</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a2e43872a985a82072a539c6a531b20bd"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a2e43872a985a82072a539c6a531b20bd">WorldPig</a></div><div class="ttdeci">@ WorldPig</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00012">game_lib.h:12</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a3a0f58a982231afc8df8d60b9d5912fd"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a3a0f58a982231afc8df8d60b9d5912fd">WorldStorage</a></div><div class="ttdeci">@ WorldStorage</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00017">game_lib.h:17</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a73e2aca614dfd781a5a278c23bf71da7"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a73e2aca614dfd781a5a278c23bf71da7">WorldPan</a></div><div class="ttdeci">@ WorldPan</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00014">game_lib.h:14</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84a9860215c7126bbb55f06f56b16317928"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84a9860215c7126bbb55f06f56b16317928">WorldMelon</a></div><div class="ttdeci">@ WorldMelon</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00010">game_lib.h:10</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84aa33d8a582651d06e0b94452146cd0953"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84aa33d8a582651d06e0b94452146cd0953">WorldApple</a></div><div class="ttdeci">@ WorldApple</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00011">game_lib.h:11</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84ae689d27cef11866d93a759f50bb5262d"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84ae689d27cef11866d93a759f50bb5262d">WorldTrash</a></div><div class="ttdeci">@ WorldTrash</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00019">game_lib.h:18</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_a98132f0f73b918ba9e40039824b2ff84af9a79984e32ea64633dc4b6c352b0446"><div class="ttname"><a href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84af9a79984e32ea64633dc4b6c352b0446">WorldTable</a></div><div class="ttdeci">@ WorldTable</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00016">game_lib.h:16</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_aa6a1c0ea604aecec52f11deccb02669d"><div class="ttname"><a href="game__lib_8h.html#aa6a1c0ea604aecec52f11deccb02669d">game_world_move</a></div><div class="ttdeci">void game_world_move(Game *g, int dx, int dy, float dt)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00589">game_lib.c:589</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_abd40cff60e9d9714a03d7ba29d37e636"><div class="ttname"><a href="game__lib_8h.html#abd40cff60e9d9714a03d7ba29d37e636">game_item_name</a></div><div class="ttdeci">const char * game_item_name(int item)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00075">game_lib.c:75</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_abeefd19727f88e5309809b223f3f5e62"><div class="ttname"><a href="game__lib_8h.html#abeefd19727f88e5309809b223f3f5e62">game_add_bonus</a></div><div class="ttdeci">void game_add_bonus(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00302">game_lib.c:302</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_ac7a2204e2c5582cea2dae9a9f15a1de7"><div class="ttname"><a href="game__lib_8h.html#ac7a2204e2c5582cea2dae9a9f15a1de7">game_world_interact</a></div><div class="ttdeci">void game_world_interact(Game *g)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00720">game_lib.c:720</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_ad692a6e376bebccca5f698eef453937f"><div class="ttname"><a href="game__lib_8h.html#ad692a6e376bebccca5f698eef453937f">game_start_blender</a></div><div class="ttdeci">int game_start_blender(Game *g, Item item)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00255">game_lib.c:255</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_addef58488fa918f3790135c57eb6dce4"><div class="ttname"><a href="game__lib_8h.html#addef58488fa918f3790135c57eb6dce4">game_start_pan</a></div><div class="ttdeci">int game_start_pan(Game *g, Item item)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00250">game_lib.c:250</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_ae084995a2152537761134eebb3ecb485"><div class="ttname"><a href="game__lib_8h.html#ae084995a2152537761134eebb3ecb485">game_harvest</a></div><div class="ttdeci">int game_harvest(Game *g, int melon, int index)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00270">game_lib.c:270</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_ae6cda28835b02276af32226181c6d0b8"><div class="ttname"><a href="game__lib_8h.html#ae6cda28835b02276af32226181c6d0b8">game_reset</a></div><div class="ttdeci">void game_reset(Game *g, int goal)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00035">game_lib.c:35</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_aefc2500be4ae97d6eebd3e74108ae045"><div class="ttname"><a href="game__lib_8h.html#aefc2500be4ae97d6eebd3e74108ae045">game_world_nearest</a></div><div class="ttdeci">int game_world_nearest(const Game *g, const WorldObject *objects, int count)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00625">game_lib.c:625</a></div></div>
+<div class="ttc" id="agame__lib_8h_html_af14dc092f82dc8fed2e39db198d6bcb3"><div class="ttname"><a href="game__lib_8h.html#af14dc092f82dc8fed2e39db198d6bcb3">game_serve</a></div><div class="ttdeci">int game_serve(Game *g, int table)</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8c_source.html#l00310">game_lib.c:310</a></div></div>
+<div class="ttc" id="astructGame_html"><div class="ttname"><a href="structGame.html">Game</a></div><div class="ttdef"><b>Definition</b> <a href="data__format_8h_source.html#l00036">data_format.h:36</a></div></div>
+<div class="ttc" id="astructWorldObject_html"><div class="ttname"><a href="structWorldObject.html">WorldObject</a></div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00021">game_lib.h:21</a></div></div>
+<div class="ttc" id="astructWorldObject_html_a1e0d0d0c6ff339b34fb55c5f08db42c0"><div class="ttname"><a href="structWorldObject.html#a1e0d0d0c6ff339b34fb55c5f08db42c0">WorldObject::index</a></div><div class="ttdeci">int index</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00023">game_lib.h:23</a></div></div>
+<div class="ttc" id="astructWorldObject_html_a49539862b65ff3bce98af6c1c5e409c8"><div class="ttname"><a href="structWorldObject.html#a49539862b65ff3bce98af6c1c5e409c8">WorldObject::h</a></div><div class="ttdeci">int h</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00025">game_lib.h:25</a></div></div>
+<div class="ttc" id="astructWorldObject_html_a7e3e0a560c1553971350344495cd2515"><div class="ttname"><a href="structWorldObject.html#a7e3e0a560c1553971350344495cd2515">WorldObject::x</a></div><div class="ttdeci">int x</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00024">game_lib.h:24</a></div></div>
+<div class="ttc" id="astructWorldObject_html_a8e0a5188b82859b4706c4d9c1e32931b"><div class="ttname"><a href="structWorldObject.html#a8e0a5188b82859b4706c4d9c1e32931b">WorldObject::kind</a></div><div class="ttdeci">WorldKind kind</div><div class="ttdef"><b>Definition</b> <a href="game__lib_8h_source.html#l00022">game_lib.h:22</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+產生者:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

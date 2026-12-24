@@ -1,0 +1,1407 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hant">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>從農場到餐桌: game_lib.c 檔案參考文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">從農場到餐桌
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 產生者: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','搜尋');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">載入中...</div>
+<div class="SRStatus" id="Searching">搜尋中...</div>
+<div class="SRStatus" id="NoMatches">無符合項目</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">函式</a>  </div>
+  <div class="headertitle"><div class="title">game_lib.c 檔案參考文件</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;<a class="el" href="game__lib_8h_source.html">game_lib.h</a>&quot;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;string.h&gt;</code><br />
+</div>
+<p><a href="game__lib_8c_source.html">查看本檔案的原始碼.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+函式</h2></td></tr>
+<tr class="memitem:a29a7a26d9387c01c1b4e9fe4fff5704a" id="r_a29a7a26d9387c01c1b4e9fe4fff5704a"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a29a7a26d9387c01c1b4e9fe4fff5704a">min_int</a> (int a, int b)</td></tr>
+<tr class="separator:a29a7a26d9387c01c1b4e9fe4fff5704a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13b8e37f8c9a0b81224c901ab4a6b6bf" id="r_a13b8e37f8c9a0b81224c901ab4a6b6bf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a13b8e37f8c9a0b81224c901ab4a6b6bf">message</a> (<a class="el" href="structGame.html">Game</a> *g, const char *s)</td></tr>
+<tr class="separator:a13b8e37f8c9a0b81224c901ab4a6b6bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6690de064c091272c9529c5b28e6711e" id="r_a6690de064c091272c9529c5b28e6711e"><td class="memItemLeft" align="right" valign="top">static unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a6690de064c091272c9529c5b28e6711e">random_next</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a6690de064c091272c9529c5b28e6711e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a864e2a097058263fb7a35940546d6dd2" id="r_a864e2a097058263fb7a35940546d6dd2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a864e2a097058263fb7a35940546d6dd2">empty_customer</a> (<a class="el" href="structCustomer.html">Customer</a> *c, int delay)</td></tr>
+<tr class="separator:a864e2a097058263fb7a35940546d6dd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53a8cc18a3477c5c42f6d539437da509" id="r_a53a8cc18a3477c5c42f6d539437da509"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a53a8cc18a3477c5c42f6d539437da509">spawn</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structCustomer.html">Customer</a> *c)</td></tr>
+<tr class="separator:a53a8cc18a3477c5c42f6d539437da509"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa78b49977da1c9ffe12aa7642a41f52a" id="r_aa78b49977da1c9ffe12aa7642a41f52a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#aa78b49977da1c9ffe12aa7642a41f52a">empty_station</a> (<a class="el" href="structStation.html">Station</a> *s)</td></tr>
+<tr class="separator:aa78b49977da1c9ffe12aa7642a41f52a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a152d338348d920b98a35aa1d7805c289" id="r_a152d338348d920b98a35aa1d7805c289"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a152d338348d920b98a35aa1d7805c289">game_init</a> (<a class="el" href="structGame.html">Game</a> *g, int goal, unsigned int seed)</td></tr>
+<tr class="separator:a152d338348d920b98a35aa1d7805c289"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6cda28835b02276af32226181c6d0b8" id="r_ae6cda28835b02276af32226181c6d0b8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ae6cda28835b02276af32226181c6d0b8">game_reset</a> (<a class="el" href="structGame.html">Game</a> *g, int goal)</td></tr>
+<tr class="separator:ae6cda28835b02276af32226181c6d0b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd40cff60e9d9714a03d7ba29d37e636" id="r_abd40cff60e9d9714a03d7ba29d37e636"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#abd40cff60e9d9714a03d7ba29d37e636">game_item_name</a> (int item)</td></tr>
+<tr class="separator:abd40cff60e9d9714a03d7ba29d37e636"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31ff43a342c5ac352dc0c2e2cea55c67" id="r_a31ff43a342c5ac352dc0c2e2cea55c67"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a31ff43a342c5ac352dc0c2e2cea55c67">update_station</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structStation.html">Station</a> *s, int isPan)</td></tr>
+<tr class="separator:a31ff43a342c5ac352dc0c2e2cea55c67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c532d099e06541d570592eb60485010" id="r_a9c532d099e06541d570592eb60485010"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a9c532d099e06541d570592eb60485010">clear_kitchen</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a9c532d099e06541d570592eb60485010"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae018f44ed4836f96211112bd1bc297b7" id="r_ae018f44ed4836f96211112bd1bc297b7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ae018f44ed4836f96211112bd1bc297b7">check_win</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:ae018f44ed4836f96211112bd1bc297b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80bcaafb71c6e1edc426d509242b1c01" id="r_a80bcaafb71c6e1edc426d509242b1c01"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a80bcaafb71c6e1edc426d509242b1c01">game_tick</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a80bcaafb71c6e1edc426d509242b1c01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4e5f43c677a600cde457fc62175986f" id="r_af4e5f43c677a600cde457fc62175986f"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#af4e5f43c677a600cde457fc62175986f">start_station</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structStation.html">Station</a> *s, <a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a> item, int isPan)</td></tr>
+<tr class="separator:af4e5f43c677a600cde457fc62175986f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33dce6d8fa7bc8ca64af529fef615d3d" id="r_a33dce6d8fa7bc8ca64af529fef615d3d"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a33dce6d8fa7bc8ca64af529fef615d3d">held_item</a> (const <a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a33dce6d8fa7bc8ca64af529fef615d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3659109902f5688b36431014f2f95599" id="r_a3659109902f5688b36431014f2f95599"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a3659109902f5688b36431014f2f95599">collect_station</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structStation.html">Station</a> *s, int isPan)</td></tr>
+<tr class="separator:a3659109902f5688b36431014f2f95599"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addef58488fa918f3790135c57eb6dce4" id="r_addef58488fa918f3790135c57eb6dce4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#addef58488fa918f3790135c57eb6dce4">game_start_pan</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a> item)</td></tr>
+<tr class="separator:addef58488fa918f3790135c57eb6dce4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad692a6e376bebccca5f698eef453937f" id="r_ad692a6e376bebccca5f698eef453937f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ad692a6e376bebccca5f698eef453937f">game_start_blender</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a> item)</td></tr>
+<tr class="separator:ad692a6e376bebccca5f698eef453937f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a241c0018ecced1f2138f2ede0d73be3e" id="r_a241c0018ecced1f2138f2ede0d73be3e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a241c0018ecced1f2138f2ede0d73be3e">game_collect_pan</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a241c0018ecced1f2138f2ede0d73be3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a638e19e68a93b3cdb5108188c1d92666" id="r_a638e19e68a93b3cdb5108188c1d92666"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a638e19e68a93b3cdb5108188c1d92666">game_collect_blender</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a638e19e68a93b3cdb5108188c1d92666"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae084995a2152537761134eebb3ecb485" id="r_ae084995a2152537761134eebb3ecb485"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ae084995a2152537761134eebb3ecb485">game_harvest</a> (<a class="el" href="structGame.html">Game</a> *g, int melon, int index)</td></tr>
+<tr class="separator:ae084995a2152537761134eebb3ecb485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5833969e9520f0cee10ff23cf88c2c61" id="r_a5833969e9520f0cee10ff23cf88c2c61"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a5833969e9520f0cee10ff23cf88c2c61">game_butcher</a> (<a class="el" href="structGame.html">Game</a> *g, int pig, int index)</td></tr>
+<tr class="separator:a5833969e9520f0cee10ff23cf88c2c61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abeefd19727f88e5309809b223f3f5e62" id="r_abeefd19727f88e5309809b223f3f5e62"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#abeefd19727f88e5309809b223f3f5e62">game_add_bonus</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:abeefd19727f88e5309809b223f3f5e62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af14dc092f82dc8fed2e39db198d6bcb3" id="r_af14dc092f82dc8fed2e39db198d6bcb3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#af14dc092f82dc8fed2e39db198d6bcb3">game_serve</a> (<a class="el" href="structGame.html">Game</a> *g, int table)</td></tr>
+<tr class="separator:af14dc092f82dc8fed2e39db198d6bcb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7663c3028037df7aac275ce4343cd8a2" id="r_a7663c3028037df7aac275ce4343cd8a2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a7663c3028037df7aac275ce4343cd8a2">game_repair</a> (<a class="el" href="structGame.html">Game</a> *g, int table)</td></tr>
+<tr class="separator:a7663c3028037df7aac275ce4343cd8a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5034808967ef53ebc3fb50b0f74f9405" id="r_a5034808967ef53ebc3fb50b0f74f9405"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a5034808967ef53ebc3fb50b0f74f9405">game_cost</a> (const <a class="el" href="structGame.html">Game</a> *g, <a class="el" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a> type)</td></tr>
+<tr class="separator:a5034808967ef53ebc3fb50b0f74f9405"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82990e044e22ead591e054798bb6f22d" id="r_a82990e044e22ead591e054798bb6f22d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a82990e044e22ead591e054798bb6f22d">game_upgrade</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a> type)</td></tr>
+<tr class="separator:a82990e044e22ead591e054798bb6f22d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7864fc2cab8c66653174b851123995ad" id="r_a7864fc2cab8c66653174b851123995ad"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a7864fc2cab8c66653174b851123995ad">breed</a> (<a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structAnimal.html">Animal</a> *animals, int *count)</td></tr>
+<tr class="separator:a7864fc2cab8c66653174b851123995ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a352f3ed1b3c0a3b067cac942050c1c19" id="r_a352f3ed1b3c0a3b067cac942050c1c19"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a352f3ed1b3c0a3b067cac942050c1c19">game_next_day</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:a352f3ed1b3c0a3b067cac942050c1c19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36d5506b533545e4dbcb0f9c1fb73b1f" id="r_a36d5506b533545e4dbcb0f9c1fb73b1f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a36d5506b533545e4dbcb0f9c1fb73b1f">world_add</a> (<a class="el" href="structWorldObject.html">WorldObject</a> *out, int *n, <a class="el" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">WorldKind</a> kind, int i, int x, int y, int w, int h)</td></tr>
+<tr class="separator:a36d5506b533545e4dbcb0f9c1fb73b1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6afec1cd3950e9a1ce2966c1358b2020" id="r_a6afec1cd3950e9a1ce2966c1358b2020"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#a6afec1cd3950e9a1ce2966c1358b2020">game_world_objects</a> (const <a class="el" href="structGame.html">Game</a> *g, <a class="el" href="structWorldObject.html">WorldObject</a> *out)</td></tr>
+<tr class="separator:a6afec1cd3950e9a1ce2966c1358b2020"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8efa3e8603d7e3963ecdce2458fed2b" id="r_ae8efa3e8603d7e3963ecdce2458fed2b"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ae8efa3e8603d7e3963ecdce2458fed2b">world_blocked</a> (float x, float y, const <a class="el" href="structWorldObject.html">WorldObject</a> *objects, int n)</td></tr>
+<tr class="separator:ae8efa3e8603d7e3963ecdce2458fed2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6a1c0ea604aecec52f11deccb02669d" id="r_aa6a1c0ea604aecec52f11deccb02669d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#aa6a1c0ea604aecec52f11deccb02669d">game_world_move</a> (<a class="el" href="structGame.html">Game</a> *g, int dx, int dy, float dt)</td></tr>
+<tr class="separator:aa6a1c0ea604aecec52f11deccb02669d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefc2500be4ae97d6eebd3e74108ae045" id="r_aefc2500be4ae97d6eebd3e74108ae045"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#aefc2500be4ae97d6eebd3e74108ae045">game_world_nearest</a> (const <a class="el" href="structGame.html">Game</a> *g, const <a class="el" href="structWorldObject.html">WorldObject</a> *objects, int count)</td></tr>
+<tr class="separator:aefc2500be4ae97d6eebd3e74108ae045"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab998394235dcb686c45c5a131543a72d" id="r_ab998394235dcb686c45c5a131543a72d"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ab998394235dcb686c45c5a131543a72d">can_hold</a> (const <a class="el" href="structGame.html">Game</a> *g, int item)</td></tr>
+<tr class="separator:ab998394235dcb686c45c5a131543a72d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af6155514d2b6d38e5c0bba82f4f61523" id="r_af6155514d2b6d38e5c0bba82f4f61523"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#af6155514d2b6d38e5c0bba82f4f61523">storage_interact</a> (<a class="el" href="structGame.html">Game</a> *g, int table)</td></tr>
+<tr class="separator:af6155514d2b6d38e5c0bba82f4f61523"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7a2204e2c5582cea2dae9a9f15a1de7" id="r_ac7a2204e2c5582cea2dae9a9f15a1de7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="game__lib_8c.html#ac7a2204e2c5582cea2dae9a9f15a1de7">game_world_interact</a> (<a class="el" href="structGame.html">Game</a> *g)</td></tr>
+<tr class="separator:ac7a2204e2c5582cea2dae9a9f15a1de7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">函式說明文件</h2>
+<a id="a7864fc2cab8c66653174b851123995ad" name="a7864fc2cab8c66653174b851123995ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7864fc2cab8c66653174b851123995ad">&#9670;&#160;</a></span>breed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void breed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structAnimal.html">Animal</a> *&#160;</td>
+          <td class="paramname"><em>animals</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00452">452</a> 行.</p>
+
+</div>
+</div>
+<a id="ab998394235dcb686c45c5a131543a72d" name="ab998394235dcb686c45c5a131543a72d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab998394235dcb686c45c5a131543a72d">&#9670;&#160;</a></span>can_hold()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int can_hold </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00666">666</a> 行.</p>
+
+</div>
+</div>
+<a id="ae018f44ed4836f96211112bd1bc297b7" name="ae018f44ed4836f96211112bd1bc297b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae018f44ed4836f96211112bd1bc297b7">&#9670;&#160;</a></span>check_win()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void check_win </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00294">294</a> 行.</p>
+
+</div>
+</div>
+<a id="a9c532d099e06541d570592eb60485010" name="a9c532d099e06541d570592eb60485010"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c532d099e06541d570592eb60485010">&#9670;&#160;</a></span>clear_kitchen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void clear_kitchen </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00102">102</a> 行.</p>
+
+</div>
+</div>
+<a id="a3659109902f5688b36431014f2f95599" name="a3659109902f5688b36431014f2f95599"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3659109902f5688b36431014f2f95599">&#9670;&#160;</a></span>collect_station()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int collect_station </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structStation.html">Station</a> *&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>isPan</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00229">229</a> 行.</p>
+
+</div>
+</div>
+<a id="a864e2a097058263fb7a35940546d6dd2" name="a864e2a097058263fb7a35940546d6dd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a864e2a097058263fb7a35940546d6dd2">&#9670;&#160;</a></span>empty_customer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void empty_customer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structCustomer.html">Customer</a> *&#160;</td>
+          <td class="paramname"><em>c</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>delay</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00013">13</a> 行.</p>
+
+</div>
+</div>
+<a id="aa78b49977da1c9ffe12aa7642a41f52a" name="aa78b49977da1c9ffe12aa7642a41f52a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa78b49977da1c9ffe12aa7642a41f52a">&#9670;&#160;</a></span>empty_station()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void empty_station </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structStation.html">Station</a> *&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00025">25</a> 行.</p>
+
+</div>
+</div>
+<a id="abeefd19727f88e5309809b223f3f5e62" name="abeefd19727f88e5309809b223f3f5e62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abeefd19727f88e5309809b223f3f5e62">&#9670;&#160;</a></span>game_add_bonus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_add_bonus </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00302">302</a> 行.</p>
+
+</div>
+</div>
+<a id="a5833969e9520f0cee10ff23cf88c2c61" name="a5833969e9520f0cee10ff23cf88c2c61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5833969e9520f0cee10ff23cf88c2c61">&#9670;&#160;</a></span>game_butcher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_butcher </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pig</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00280">280</a> 行.</p>
+
+</div>
+</div>
+<a id="a638e19e68a93b3cdb5108188c1d92666" name="a638e19e68a93b3cdb5108188c1d92666"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a638e19e68a93b3cdb5108188c1d92666">&#9670;&#160;</a></span>game_collect_blender()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_collect_blender </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00265">265</a> 行.</p>
+
+</div>
+</div>
+<a id="a241c0018ecced1f2138f2ede0d73be3e" name="a241c0018ecced1f2138f2ede0d73be3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a241c0018ecced1f2138f2ede0d73be3e">&#9670;&#160;</a></span>game_collect_pan()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_collect_pan </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00260">260</a> 行.</p>
+
+</div>
+</div>
+<a id="a5034808967ef53ebc3fb50b0f74f9405" name="a5034808967ef53ebc3fb50b0f74f9405"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5034808967ef53ebc3fb50b0f74f9405">&#9670;&#160;</a></span>game_cost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_cost </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a>&#160;</td>
+          <td class="paramname"><em>type</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00389">389</a> 行.</p>
+
+</div>
+</div>
+<a id="ae084995a2152537761134eebb3ecb485" name="ae084995a2152537761134eebb3ecb485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae084995a2152537761134eebb3ecb485">&#9670;&#160;</a></span>game_harvest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_harvest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>melon</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00270">270</a> 行.</p>
+
+</div>
+</div>
+<a id="a152d338348d920b98a35aa1d7805c289" name="a152d338348d920b98a35aa1d7805c289"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a152d338348d920b98a35aa1d7805c289">&#9670;&#160;</a></span>game_init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_init </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>goal</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>seed</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00030">30</a> 行.</p>
+
+</div>
+</div>
+<a id="abd40cff60e9d9714a03d7ba29d37e636" name="abd40cff60e9d9714a03d7ba29d37e636"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd40cff60e9d9714a03d7ba29d37e636">&#9670;&#160;</a></span>game_item_name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * game_item_name </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>item</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00075">75</a> 行.</p>
+
+</div>
+</div>
+<a id="a352f3ed1b3c0a3b067cac942050c1c19" name="a352f3ed1b3c0a3b067cac942050c1c19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a352f3ed1b3c0a3b067cac942050c1c19">&#9670;&#160;</a></span>game_next_day()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_next_day </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00461">461</a> 行.</p>
+
+</div>
+</div>
+<a id="a7663c3028037df7aac275ce4343cd8a2" name="a7663c3028037df7aac275ce4343cd8a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7663c3028037df7aac275ce4343cd8a2">&#9670;&#160;</a></span>game_repair()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_repair </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>table</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00381">381</a> 行.</p>
+
+</div>
+</div>
+<a id="ae6cda28835b02276af32226181c6d0b8" name="ae6cda28835b02276af32226181c6d0b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6cda28835b02276af32226181c6d0b8">&#9670;&#160;</a></span>game_reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_reset </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>goal</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00035">35</a> 行.</p>
+
+</div>
+</div>
+<a id="af14dc092f82dc8fed2e39db198d6bcb3" name="af14dc092f82dc8fed2e39db198d6bcb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af14dc092f82dc8fed2e39db198d6bcb3">&#9670;&#160;</a></span>game_serve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_serve </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>table</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00310">310</a> 行.</p>
+
+</div>
+</div>
+<a id="ad692a6e376bebccca5f698eef453937f" name="ad692a6e376bebccca5f698eef453937f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad692a6e376bebccca5f698eef453937f">&#9670;&#160;</a></span>game_start_blender()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_start_blender </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a>&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00255">255</a> 行.</p>
+
+</div>
+</div>
+<a id="addef58488fa918f3790135c57eb6dce4" name="addef58488fa918f3790135c57eb6dce4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addef58488fa918f3790135c57eb6dce4">&#9670;&#160;</a></span>game_start_pan()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_start_pan </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a>&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00250">250</a> 行.</p>
+
+</div>
+</div>
+<a id="a80bcaafb71c6e1edc426d509242b1c01" name="a80bcaafb71c6e1edc426d509242b1c01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80bcaafb71c6e1edc426d509242b1c01">&#9670;&#160;</a></span>game_tick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_tick </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00122">122</a> 行.</p>
+
+</div>
+</div>
+<a id="a82990e044e22ead591e054798bb6f22d" name="a82990e044e22ead591e054798bb6f22d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82990e044e22ead591e054798bb6f22d">&#9670;&#160;</a></span>game_upgrade()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_upgrade </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="data__format_8h.html#afcec0693095c8153b894d2a4f32963f2">Upgrade</a>&#160;</td>
+          <td class="paramname"><em>type</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00409">409</a> 行.</p>
+
+</div>
+</div>
+<a id="ac7a2204e2c5582cea2dae9a9f15a1de7" name="ac7a2204e2c5582cea2dae9a9f15a1de7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7a2204e2c5582cea2dae9a9f15a1de7">&#9670;&#160;</a></span>game_world_interact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_world_interact </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00720">720</a> 行.</p>
+
+</div>
+</div>
+<a id="aa6a1c0ea604aecec52f11deccb02669d" name="aa6a1c0ea604aecec52f11deccb02669d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6a1c0ea604aecec52f11deccb02669d">&#9670;&#160;</a></span>game_world_move()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void game_world_move </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>dx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>dy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>dt</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00589">589</a> 行.</p>
+
+</div>
+</div>
+<a id="aefc2500be4ae97d6eebd3e74108ae045" name="aefc2500be4ae97d6eebd3e74108ae045"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefc2500be4ae97d6eebd3e74108ae045">&#9670;&#160;</a></span>game_world_nearest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_world_nearest </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structWorldObject.html">WorldObject</a> *&#160;</td>
+          <td class="paramname"><em>objects</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00625">625</a> 行.</p>
+
+</div>
+</div>
+<a id="a6afec1cd3950e9a1ce2966c1358b2020" name="a6afec1cd3950e9a1ce2966c1358b2020"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6afec1cd3950e9a1ce2966c1358b2020">&#9670;&#160;</a></span>game_world_objects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int game_world_objects </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structWorldObject.html">WorldObject</a> *&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00494">494</a> 行.</p>
+
+</div>
+</div>
+<a id="a33dce6d8fa7bc8ca64af529fef615d3d" name="a33dce6d8fa7bc8ca64af529fef615d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33dce6d8fa7bc8ca64af529fef615d3d">&#9670;&#160;</a></span>held_item()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int held_item </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00655">655</a> 行.</p>
+
+</div>
+</div>
+<a id="a13b8e37f8c9a0b81224c901ab4a6b6bf" name="a13b8e37f8c9a0b81224c901ab4a6b6bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13b8e37f8c9a0b81224c901ab4a6b6bf">&#9670;&#160;</a></span>message()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void message </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>s</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00007">7</a> 行.</p>
+
+</div>
+</div>
+<a id="a29a7a26d9387c01c1b4e9fe4fff5704a" name="a29a7a26d9387c01c1b4e9fe4fff5704a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29a7a26d9387c01c1b4e9fe4fff5704a">&#9670;&#160;</a></span>min_int()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int min_int </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>b</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00006">6</a> 行.</p>
+
+</div>
+</div>
+<a id="a6690de064c091272c9529c5b28e6711e" name="a6690de064c091272c9529c5b28e6711e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6690de064c091272c9529c5b28e6711e">&#9670;&#160;</a></span>random_next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static unsigned int random_next </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00009">9</a> 行.</p>
+
+</div>
+</div>
+<a id="a53a8cc18a3477c5c42f6d539437da509" name="a53a8cc18a3477c5c42f6d539437da509"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53a8cc18a3477c5c42f6d539437da509">&#9670;&#160;</a></span>spawn()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void spawn </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structCustomer.html">Customer</a> *&#160;</td>
+          <td class="paramname"><em>c</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00018">18</a> 行.</p>
+
+</div>
+</div>
+<a id="af4e5f43c677a600cde457fc62175986f" name="af4e5f43c677a600cde457fc62175986f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4e5f43c677a600cde457fc62175986f">&#9670;&#160;</a></span>start_station()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int start_station </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structStation.html">Station</a> *&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="data__format_8h.html#a9933216bbddb97e671cd515e268dfa42">Item</a>&#160;</td>
+          <td class="paramname"><em>item</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>isPan</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00215">215</a> 行.</p>
+
+</div>
+</div>
+<a id="af6155514d2b6d38e5c0bba82f4f61523" name="af6155514d2b6d38e5c0bba82f4f61523"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6155514d2b6d38e5c0bba82f4f61523">&#9670;&#160;</a></span>storage_interact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void storage_interact </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>table</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00673">673</a> 行.</p>
+
+</div>
+</div>
+<a id="a31ff43a342c5ac352dc0c2e2cea55c67" name="a31ff43a342c5ac352dc0c2e2cea55c67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31ff43a342c5ac352dc0c2e2cea55c67">&#9670;&#160;</a></span>update_station()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void update_station </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structGame.html">Game</a> *&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structStation.html">Station</a> *&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>isPan</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00092">92</a> 行.</p>
+
+</div>
+</div>
+<a id="a36d5506b533545e4dbcb0f9c1fb73b1f" name="a36d5506b533545e4dbcb0f9c1fb73b1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36d5506b533545e4dbcb0f9c1fb73b1f">&#9670;&#160;</a></span>world_add()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void world_add </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structWorldObject.html">WorldObject</a> *&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="game__lib_8h.html#a98132f0f73b918ba9e40039824b2ff84">WorldKind</a>&#160;</td>
+          <td class="paramname"><em>kind</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>w</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>h</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00480">480</a> 行.</p>
+
+</div>
+</div>
+<a id="ae8efa3e8603d7e3963ecdce2458fed2b" name="ae8efa3e8603d7e3963ecdce2458fed2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8efa3e8603d7e3963ecdce2458fed2b">&#9670;&#160;</a></span>world_blocked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int world_blocked </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structWorldObject.html">WorldObject</a> *&#160;</td>
+          <td class="paramname"><em>objects</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">定義在 <a class="el" href="game__lib_8c_source.html">game_lib.c</a> 檔案之第 <a class="el" href="game__lib_8c_source.html#l00564">564</a> 行.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+產生者:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>
