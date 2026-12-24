@@ -1,0 +1,4 @@
+﻿  Form1.cpp
+  game_lib.c
+  Form1.obj : 發現 MSIL 模組。MSIL 的累加連結已停用。正在執行完整連結
+  CppCLR_WinformsProject.vcxproj -> C:\Users\Administrator\Desktop\115221015_final\115221015_final\x64\Debug\CppCLR_WinformsProject.exe

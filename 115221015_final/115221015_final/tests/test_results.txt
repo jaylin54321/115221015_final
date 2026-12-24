@@ -1,0 +1,6 @@
+PASS: pork/beef, 20/21 seconds, pickup, trash only, pan reuse, multi-pan cleanup before upgrades.
+PASS: bonus, threshold, phase guards and regular service win.
+PASS: harvest, one item type, hand icon state, storage, trash, cooking and serving.
+PASS: closing service, no new customers, kitchen upgrade and next-day cleanup.
+PASS: upgraded appliances operate independently.
+PASS: maximum-upgrade object capacity, boundaries and non-overlapping collision rectangles.

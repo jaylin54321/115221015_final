@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\administrator\\desktop\\115221015_final\\115221015_final\\game_lib.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\administrator\\desktop\\115221015_final\\115221015_final\\data_format.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CppCLR_W.664849E4\\x64\\Debug\\Form1.cpp.obj.dt.obj",
+            "outputs": [
+                "CppCLR_W.664849E4\\x64\\Debug\\Form1.cpp.obj.dt.module.json",
+                "CppCLR_W.664849E4\\x64\\Debug\\Form1.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
